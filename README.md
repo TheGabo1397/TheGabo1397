@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi there, I'm Juan Gabriel Castro 👋
 
-<!--
-**TheGabo1397/TheGabo1397** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer from the Dominican Republic 🇩🇴
 
-Here are some ideas to get you started:
+I'm passionate about building software that solves real-world problems. My interests include backend development, mobile applications, artificial intelligence, and game development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+- JavaScript
+- TypeScript
+- Node.js
+- Express.js
+- React Native
+- Expo
+- SQLite
+- MongoDB
+- Firebase
+- Git & GitHub
+
+---
+
+## 📌 Featured Projects
+
+### 📚 School Management System V2
+A modern educational management platform designed for schools.
+
+### 📱 ChispaApp
+A social mobile application built with React Native and Firebase.
+
+### 🤖 EduAlerta
+An educational platform focused on improving communication and school management.
+
+---
+
+## 🌱 Currently Learning
+
+- C++
+- Algorithms & Data Structures
+- Linux
+- Game Development
+- Software Architecture
+
+---
+
+## 🎯 Goal
+
+My goal is to become a software engineer specializing in backend systems, AI, and game development while contributing to projects that make a real impact.
+
+---
+
+## 📫 Contact
+
+📧 gabrielcastro010413@gmail.com
